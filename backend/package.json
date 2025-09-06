@@ -1,0 +1,24 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sivaprasadkilari/react-chatapp.git"
+  },
+  "keywords": [
+    "react",
+    "chat",
+    "app"
+  ],
+  "author": "siva prasad kilari",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sivaprasadkilari/react-chatapp/issues"
+  },
+  "homepage": "https://github.com/sivaprasadkilari/react-chatapp#readme",
+  "description": ""
+}
